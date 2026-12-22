@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="سراب وسند">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset=".62" stop-color="#1d2a5e"/>
+      <stop offset="1" stop-color="#0e3a4a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe9a8"/>
+      <stop offset=".55" stop-color="#f5b942"/>
+      <stop offset="1" stop-color="#d9822b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".38" r=".45">
+      <stop offset="0" stop-color="#ffedb5" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#ffedb5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#sky)"/>
+  <circle cx="256" cy="196" r="170" fill="url(#glow)"/>
+  <g fill="#cfe3ff" opacity=".85" font-family="serif">
+    <text x="70" y="110" font-size="44">ح</text>
+    <text x="404" y="96" font-size="38">ر</text>
+    <text x="96" y="238" font-size="34">ف</text>
+    <text x="396" y="252" font-size="40">ن</text>
+    <text x="150" y="76" font-size="26">م</text>
+    <text x="338" y="150" font-size="26">ع</text>
+  </g>
+  <path d="M256 92 L292 300 L220 300 Z" fill="#f4ead2"/>
+  <path d="M238 176 L274 176 L282 226 L230 226 Z" fill="#c8433c"/>
+  <path d="M231 252 L281 252 L288 300 L224 300 Z" fill="#c8433c"/>
+  <rect x="236" y="66" width="40" height="34" rx="6" fill="url(#gold)"/>
+  <path d="M228 66 L256 40 L284 66 Z" fill="#8c2f2a"/>
+  <path d="M236 82 L96 40 L110 116 Z" fill="#ffe9a8" opacity=".28"/>
+  <path d="M276 82 L416 40 L402 116 Z" fill="#ffe9a8" opacity=".28"/>
+  <text x="196" y="352" font-family="serif" font-size="118" font-weight="bold" fill="url(#gold)">س</text>
+  <text x="282" y="352" font-family="serif" font-size="118" font-weight="bold" fill="#7fd4c1">س</text>
+  <g stroke="#0b1026" stroke-width="5" fill="#101a3a">
+    <path d="M388 356 q10-34 34-30 q22 4 20 30 l-4 22 q-26 10-50 0 Z"/>
+    <path d="M396 332 l-4-20 18 12 M428 330 l8-18 12 16" fill="none"/>
+  </g>
+  <circle cx="408" cy="350" r="4" fill="#ffe9a8"/>
+  <circle cx="428" cy="350" r="4" fill="#ffe9a8"/>
+  <path d="M60 402 q48-26 96 0 t96 0 t96 0 t96 0" fill="none" stroke="#3fa7c4" stroke-width="10" stroke-linecap="round"/>
+  <text x="256" y="466" text-anchor="middle" font-family="sans-serif" font-size="46" font-weight="bold" fill="#ffffff">سراب وسند</text>
+</svg>
