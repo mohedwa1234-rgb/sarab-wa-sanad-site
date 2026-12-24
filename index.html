@@ -35,6 +35,12 @@
       <p class="micro" data-i18n="instantText">الفحص الفوري قبل الدمج متاح للتركيب بمستودعكم، والحظر الفعلي للدمج يحتاج تفعيله كفحص مطلوب بحماية الفرع عندكم.</p>
       <a class="btn ghost" href="#subscribe" data-i18n="subBtn">اشترك بالحماية الشهرية</a>
     </article>
+    <article class="offer">
+      <p class="tag" data-i18n="secTag">أمن سيبراني — اشتراك منفصل</p>
+      <h3><s>300</s> <strong>150 USDC</strong><span data-i18n="perMonth">/شهر</span></h3>
+      <p data-i18n="secText">جدار Cloudflare تركيباً وضبطاً ومراقبة، دفاع لحظي، تمويه وفخاخ، عزل بدرجات بموافقة مسبقة، تسجيل IP مختوم، جدران متعددة، إلغاء قيمة المسروق، تنبيهات وتقرير شهري. سعر الإطلاق لأول خمسة عملاء ثم 300.</p>
+      <a class="btn ghost" href="#subscribe" data-i18n="secBtn">اشترك بالأمن السيبراني</a>
+    </article>
   </section>
 
   <section id="referral" class="section">
@@ -65,6 +71,7 @@
       <label><span data-i18n="company">اسم الشركة</span><input id="fCompany" required autocomplete="organization"></label>
       <label><span data-i18n="email">الإيميل</span><input id="fEmail" type="email" required dir="ltr" autocomplete="email"></label>
       <label><span data-i18n="repo">رابط المستودع</span><input id="fRepo" type="url" required dir="ltr" placeholder="https://github.com/company/repo"></label>
+      <label><span data-i18n="planLabel">الخطة</span><select id="fPlan"><option value="Monthly code protection 90 USDC launch (first scan free)" data-i18n="planCode">حماية كود 90 إطلاق</option><option value="Defensive cybersecurity 150 USDC launch" data-i18n="planSecurity">أمن سيبراني 150 إطلاق</option></select></label>
       <label class="check"><input id="fConsent" type="checkbox" required><span data-i18n="consent">أوافق على فحص مستودعي دفاعياً لحمايته، وهذه الموافقة هي إذني.</span></label>
       <button class="btn primary" type="submit" data-i18n="submit">ابدأ الاشتراك والفحص المجاني</button>
       <p class="micro" id="subMsg" role="status"></p>
